@@ -10,10 +10,11 @@ import { dirname } from "node:path";
 const OUT = "/output/entry.txt";
 
 // The excuse, beat by beat: the apology first, then the repeat
-// offender's loyalty card, then the free tenth excuse.
+// offender's HR-stamped loyalty card, then today's stamped excuse
+// with the deadpan twist saved for the final words.
 const PARTS = [
-  "Sorry I'm late again — my excuses are on a loyalty card now,",
-  "and this one is my tenth, so it's free.",
+  "Sorry I'm late again — HR stamps my excuse loyalty card on sight now;",
+  "today's stamp: 'held up by a revolving door doing a software update.'",
 ];
 const LINE = PARTS.join(" ");
 
